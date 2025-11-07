@@ -1,0 +1,15 @@
+<h1>All Stores</h1>
+
+<%= link_to "Add Store", new_store_path %>
+
+<ul>
+  <% @stores.each do |store| %>
+    <li>
+      <%= link_to store.store_name, store %>
+      | <%= link_to "Edit", edit_store_path(store) %>
+      | <%= button_to "Delete", store, method: :delete, data: { turbo_confirm: "Are you sure?" } %>
+
+
+    </li>
+  <% end %>
+</ul>

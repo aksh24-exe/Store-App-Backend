@@ -1,0 +1,9 @@
+ <h1>Individual Product</h1>
+
+ <h3><%= "Product id is #{@product.id}" %></h3>
+ <h3><%= "Product name is #{@product.name}" %></h3>
+ <h3><%= "Product Price is #{@product.price}" %></h3>
+
+ <%= button_to "Delete", @product, method: :delete, data: { turbo_confirm: "Are you sure?" } %>
+
+ <%= link_to "Back", products_path %>

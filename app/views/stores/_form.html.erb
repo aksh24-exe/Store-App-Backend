@@ -1,0 +1,15 @@
+<%# Partial in Rails? %>
+
+<%= form_with(model: @store) do |form| %>
+  <p>
+    <%= form.label :store_name %><br>
+    <%= form.text_field :store_name %>
+  </p>
+
+  <p>
+    <%= form.label :store_description %><br>
+    <%= form.text_area :store_description %>
+  </p>
+
+  <%= form.submit %>
+<% end %>

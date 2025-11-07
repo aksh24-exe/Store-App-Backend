@@ -1,0 +1,16 @@
+<h2><%= @store.store_name %></h2>
+<p><%= @store.store_description %></p>
+
+<h3>Products in this store:</h3>
+
+<% @store.products.each do |product| %>
+  <p>
+    <%= link_to product.name, product_path(product.id) %>
+    (Price: <%= product.price %>)
+  </p>
+<% end %>
+
+
+<%= link_to "Back", stores_path %>
+
+
